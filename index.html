@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  <script defer src="main.js"></script></head>
+  <body>
+    <header>
+      <nav>
+        <h1>To Dos</h1>
+      </nav>
+    </header>
+    <div id="after-main" hidden>
+      <div id="sidebar">
+        <h3 id="username"></h3>
+        <div id="buttons">
+          <button id="create-project">create new list</button>
+          <button id="old-project"></button>
+        </div>
+      </div>
+      <div id="content">
+        <div id="current project">
+          <h2 id="project name"></h2>
+
+          <div id="create-list">
+            <input
+              type="text"
+              name="list"
+              id="new-list"
+              placeholder="what do you need to complete today"
+            />
+            <button type="button">Add</button>
+          </div>
+
+          <ul id="lists">
+            <li>demo-list</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div id="main"></div>
+    <footer>Made with love by @acodein</footer>
+  </body>
+</html>
